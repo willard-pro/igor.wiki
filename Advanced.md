@@ -1,5 +1,3 @@
-# Syntax
-
 ## Igor Domain Language
 
  Below is an example of the syntax and keywords used to construct a module with it's available functionality.
