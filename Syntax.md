@@ -1,4 +1,4 @@
-# Advanced
+# Syntax
 
 ## Igor Domain Language
 
