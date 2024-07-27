@@ -1,3 +1,5 @@
+A module represent a package of scripts which provides the user with various but related functionalities. 
+
 ## Create Module
 
 To add custom module, run Igor in administrative mode and navigate to *Create Module* and follow the prompts.  Have the following information ready:
