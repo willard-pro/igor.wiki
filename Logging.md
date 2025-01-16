@@ -14,4 +14,20 @@ Igor provides logging at different log levels which are visible depending in whi
 Starting Igor in its default mode, only the necessary information is displayed.
 
 ![Default Mode](images/log-level-default.png)
+
+## Verbose Output
+When enabling verbose output on Igor, INFO level logs will also be presented to the user.
+
+![Image Alt Text](images/log-level-verbose.png)
+
+## Development Mode Enabled
+When starting Igor in development mode, INFO level logs will also be presented to the developer.  This is similar output as to enabling verbose output.
+
+## Development Mode and Verbose Output Enabled
+When enabling verbose output while starting Igor in development mode , DEBUG level logs will be visible to the developer.
+
+![Image Alt Text](images/log-level-develop-verbose.png)
+
+
+
  
